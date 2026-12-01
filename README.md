@@ -16,7 +16,7 @@ I enjoy taking a problem from the first interface to the data model, integration
 | Backend | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,php,laravel,py" height="36" alt="Node.js, NestJS, .NET, C#, PHP, Laravel, Python"><br><sub>Node.js, NestJS, .NET, ASP.NET, C#, VB.NET, PHP, Laravel, Python, REST APIs</sub> |
 | Data | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase" height="36" alt="PostgreSQL, MySQL, SQLite, Supabase"><br><sub>PostgreSQL, MySQL, SQLite, Supabase, SQL, PL/SQL</sub> |
 | Cloud & delivery | <img src="https://skillicons.dev/icons?i=aws,docker" height="36" alt="AWS, Docker"><br><sub>AWS, Docker, environment-aware deployments</sub> |
-| Quality | <img src="https://skillicons.dev/icons?i=jest,vitest" height="36" alt="Jest, Vitest"><br><sub>Vitest, Jest, ESLint, validation and secure application architecture</sub> |
+| Quality | <img src="https://skillicons.dev/icons?i=jest,vitest" height="36" alt="Jest, Vitest"><br><sub>Vitest, Jest, xUnit, Testcontainers, ESLint, validation and secure application architecture</sub> |
 | Tools & automation | <img src="https://skillicons.dev/icons?i=git,github,wordpress" height="36" alt="Git, GitHub, WordPress"><br><sub>Git, GitHub, WordPress, n8n, Model Context Protocol (MCP), Jira, cPanel</sub> |
 
 ## Featured projects
@@ -28,6 +28,14 @@ A fictitious digital bank built as a portfolio project, with real banking rules:
 <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,react,ts,docker" height="28" alt="C#, .NET, PostgreSQL, React, TypeScript, Docker">
 
 **C# · ASP.NET Core 10 · EF Core · PostgreSQL · React 19 · TypeScript · SignalR · Docker**
+
+### [Service Order System](https://github.com/JhonReimberg/ordem-de-servico)
+
+A service-order system for an electronics repair shop, from the front desk to delivery: customer records with address lookup by Brazilian postal code (CEP) and validated CPF/CNPJ, repair orders with diagnosis, parts and labor, a controlled status flow (open → in progress → ready → delivered), delivery with payment method and attendant, and printable orders (PDF). Role-based access (admin, front desk, technician) with sessions revoked instantly on role or password changes, optimistic concurrency with PostgreSQL `xmin`, login rate limiting per IP and per e-mail, light/dark theme and 61 tests against a real PostgreSQL (Testcontainers).
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,react,ts,docker" height="28" alt="C#, .NET, PostgreSQL, React, TypeScript, Docker">
+
+**C# · ASP.NET Core 10 · EF Core · PostgreSQL · React 19 · TypeScript · xUnit · Testcontainers**
 
 ### [Digital Portal](https://github.com/JhonReimberg/fv-digital-portal-showcase)
 
